@@ -1,7 +1,7 @@
 import os
 
 OUTPUT_DIR = os.environ.get("OUTPUT_DIR", "/output")
-ENTRY_TEXT = "BUG: Login page rejects my password every morning until I remember I changed it last night"
+ENTRY_TEXT = "BUG: App refuses to accept 'Password123' after I shared it in the team chat and someone changed it"
 
 
 def main() -> None:
